@@ -1,0 +1,1527 @@
+[
+  {
+    "id": "kanto-1",
+    "region": "Kanto",
+    "nombre": "Anciano y su Machop",
+    "lugar": "Ciudad Carmín",
+    "guia": "Derrota a Presidente Club Fans (Dewgong nv. 25, Fearow nv. 25, Rapidash nv. 25). Derrota a Domador Tienda Bicis (Arbok nv. 24, Persian nv. 25, Hitmonchan nv. 26).",
+    "pasos": [
+      {
+        "entrenador": "Presidente Club Fans",
+        "equipo": [
+          {
+            "nombre": "Dewgong",
+            "nivel": "25",
+            "movs": "Acua aro, acua jet, golpe cabeza, canto helado"
+          },
+          {
+            "nombre": "Fearow",
+            "nivel": "25",
+            "movs": "Ataque furia, ataque ala, ala de acero, danza pluma"
+          },
+          {
+            "nombre": "Rapidash",
+            "nivel": "25",
+            "movs": "Pisotón, doble patada, nitrocarga, fuego fatuo"
+          }
+        ]
+      },
+      {
+        "entrenador": "Domador Tienda Bicis",
+        "equipo": [
+          {
+            "nombre": "Arbok",
+            "nivel": "24",
+            "movs": "Deslumbrar, colm.rayo, colm.veneno, excavar"
+          },
+          {
+            "nombre": "Persian",
+            "nivel": "25",
+            "movs": "Sorpresa, día de pago, finta, rayo burbuja"
+          },
+          {
+            "nombre": "Hitmonchan",
+            "nivel": "26",
+            "movs": "Ultrapuño, puño hielo, puño fuego, ultrapuño"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "kanto-2",
+    "region": "Kanto",
+    "nombre": "Mansión Azulona",
+    "lugar": "Gurú Pescador Carmín",
+    "guia": "Derrota a Domador Macuto (Raticate nv. 26, Sandslash nv. 27, Arbok nv. 27, Kingler nv. 28).",
+    "pasos": [
+      {
+        "entrenador": "Domador Macuto",
+        "equipo": [
+          {
+            "nombre": "Raticate",
+            "nivel": "26",
+            "movs": "Placaje, hipercolmillo, at.rápido, persecución"
+          },
+          {
+            "nombre": "Sandslash",
+            "nivel": "27",
+            "movs": "Cuchillada, puya nociva, giro rápido, bucle arena"
+          },
+          {
+            "nombre": "Arbok",
+            "nivel": "27",
+            "movs": "Colm.Veneno, deslumbrar, gigadrenado, colm.rayo"
+          },
+          {
+            "nombre": "Kingler",
+            "nivel": "28",
+            "movs": "Pisotón, rayo burbuja, viento hielo, def.férrea"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "kanto-3",
+    "region": "Kanto",
+    "nombre": "Jardín Carmín",
+    "lugar": "Cazabichos Plateada",
+    "guia": "Derrota a Motorista Florín (Ariados nv. 33, Croconaw nv. 33, Sudowoodo nv. 34, Houndoom nv. 35).",
+    "pasos": [
+      {
+        "entrenador": "Motorista Florín",
+        "equipo": [
+          {
+            "nombre": "Ariados",
+            "nivel": "33",
+            "movs": "Telaraña, veneno x, tijera x, púas tóxicas"
+          },
+          {
+            "nombre": "Croconaw",
+            "nivel": "33",
+            "movs": "Mordisco, acua jet, colm.hielo, garra brutal"
+          },
+          {
+            "nombre": "Sudowoodo",
+            "nivel": "34",
+            "movs": "Tumba rocas, patada baja, golpe bajo, plancha corporal"
+          },
+          {
+            "nombre": "Houndoom",
+            "nivel": "35",
+            "movs": "Mordisco, colm.fuego, fuego fatuo, colm.rayo"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "kanto-4",
+    "region": "Kanto",
+    "nombre": "Ciudad Fucsia",
+    "lugar": "Gurú Pescador Ruta 12",
+    "guia": "Derrota a Gurú Pescador Fucsia (Poliwhirl nv. 35, Seaking nv. 36, Seadra nv. 36, Gyarados nv. 36, Gyarados nv. 37). Derrota a Guarda Safari Slowpoke (Shellder nv. 37, Slowpoke nv. 37, Gastly nv. 37, Cloyster nv. 38, Slowbro nv. 38).",
+    "pasos": [
+      {
+        "entrenador": "Gurú Pescador Fucsia",
+        "equipo": [
+          {
+            "nombre": "Poliwhirl",
+            "nivel": "35",
+            "movs": "Hidropulso, viento hielo, disp.lodo, hipnosis"
+          },
+          {
+            "nombre": "Seaking",
+            "nivel": "36",
+            "movs": "Cascada, megacuerno, taladradora, bote"
+          },
+          {
+            "nombre": "Seadra",
+            "nivel": "36",
+            "movs": "Hidropulso, dracoaliento, danza lluvia, rayo aurora"
+          },
+          {
+            "nombre": "Gyarados",
+            "nivel": "36",
+            "movs": "Furia dragón, golpe, descanso, sonámbulo"
+          },
+          {
+            "nombre": "Gyarados",
+            "nivel": "37",
+            "movs": "Onda trueno, bote, buceo, colm.hielo"
+          }
+        ]
+      },
+      {
+        "entrenador": "Guarda Safari Slowpoke",
+        "equipo": [
+          {
+            "nombre": "Shellder",
+            "nivel": "37",
+            "movs": "Carámbano, hidropulso, pedrada, púas"
+          },
+          {
+            "nombre": "Slowpoke",
+            "nivel": "37",
+            "movs": "Psíquico, surf, rayo hielo, bostezo"
+          },
+          {
+            "nombre": "Gastly",
+            "nivel": "37",
+            "movs": "Bola sombra, bomba lodo, rayo, hipnosis"
+          },
+          {
+            "nombre": "Cloyster",
+            "nivel": "38",
+            "movs": "Surf, rayo hielo, pedrada, púas"
+          },
+          {
+            "nombre": "Slowbro",
+            "nivel": "38",
+            "movs": "Surf, relajo, psíquico, amnesia"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "kanto-5",
+    "region": "Kanto",
+    "nombre": "Motorista Azafrán",
+    "lugar": "Museo Plateada",
+    "guia": "Derrota a Sabio Thomas (Sunflora nv. 40, Xatu nv. 41, Togetic nv. 41, Kabutops nv. 42, Ampharos nv. 43).",
+    "pasos": [
+      {
+        "entrenador": "Sabio Thomas",
+        "equipo": [
+          {
+            "nombre": "Sunflora",
+            "nivel": "40",
+            "movs": "Gigadrenado, bomba lodo, tierra viva, brillo mágico"
+          },
+          {
+            "nombre": "Xatu",
+            "nivel": "41",
+            "movs": "Psíquico, tajo aéreo, bola sombra, respiro"
+          },
+          {
+            "nombre": "Togetic",
+            "nivel": "41",
+            "movs": "Psíquico, lanzallamas, brillo mágico, sol matinal"
+          },
+          {
+            "nombre": "Kabutops",
+            "nivel": "42",
+            "movs": "Avalancha, chupavidas, hidroariete, acua jet"
+          },
+          {
+            "nombre": "Ampharos",
+            "nivel": "43",
+            "movs": "Chispazo, pulso dragón, joya de luz, onda trueno"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "kanto-6",
+    "region": "Kanto",
+    "nombre": "Subterráneo Ruta 5",
+    "lugar": "Laboratorio Canela",
+    "guia": "Derrota a Pokemaníaco Matías (Lickitung nv. 41, Marowak nv. 42, Kangaskhan nv. 43, Flareon nv. 44, Vaporeon nv. 44, Jolteon nv. 44).",
+    "pasos": [
+      {
+        "entrenador": "Pokemaníaco Matías",
+        "equipo": [
+          {
+            "nombre": "Lickitung",
+            "nivel": "41",
+            "movs": "Golpe cuerpo, desarme, lanzallamas, deseo"
+          },
+          {
+            "nombre": "Marowak",
+            "nivel": "42",
+            "movs": "Huesomerang, desarme, puño fuego, puño sombra"
+          },
+          {
+            "nombre": "Kangaskhan",
+            "nivel": "43",
+            "movs": "Sorpresa, puño drenaje, triturar, golpe cuerpo"
+          },
+          {
+            "nombre": "Flareon",
+            "nivel": "44",
+            "movs": "Sofoco, cola férrea, golpe cuerpo, fuerza bruta"
+          },
+          {
+            "nombre": "Vaporeon",
+            "nivel": "44",
+            "movs": "Escaldar, rayo hielo, bola sombra, arm.ácida"
+          },
+          {
+            "nombre": "Jolteon",
+            "nivel": "44",
+            "movs": "Rayo, bola sombra, vozarrón, doble rayo"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "kanto-7",
+    "region": "Kanto",
+    "nombre": "Mansión Canela - Combate Triple",
+    "lugar": "Científico Fucsia",
+    "guia": "Derrota a Primer Estafador (Charmeleon nv. 39, Raticate nv. 40, Magmar nv. 41, Scyther nv. 42). Derrota a Segundo Estafador (Ninetales nv. 40, Raticate nv. 40, Electabuzz nv. 42, Tauros nv. 43). Derrota a Tercer Estafador (Arbok nv. 41, Raichu nv. 42, Rapidash nv. 43, Jynx nv. 43, Gyarados nv. 44).",
+    "pasos": [
+      {
+        "entrenador": "Primer Estafador",
+        "equipo": [
+          {
+            "nombre": "Charmeleon",
+            "nivel": "39",
+            "movs": "Lanzallamas, at.rápido, puño trueno, garra dragón"
+          },
+          {
+            "nombre": "Raticate",
+            "nivel": "40",
+            "movs": "Hipercolmillo, triturar, cola férrea, ida y vuelta"
+          },
+          {
+            "nombre": "Magmar",
+            "nivel": "41",
+            "movs": "Hiperrayo, bomba lodo, puño trueno, lanzallamas"
+          },
+          {
+            "nombre": "Scyther",
+            "nivel": "42",
+            "movs": "Ataque ala, picadura, ala de acero, respiro"
+          }
+        ]
+      },
+      {
+        "entrenador": "Segundo Estafador",
+        "equipo": [
+          {
+            "nombre": "Ninetales",
+            "nivel": "40",
+            "movs": "Lanzallamas, paranormal, energibola, fuego fatuo"
+          },
+          {
+            "nombre": "Raticate",
+            "nivel": "40",
+            "movs": "Hipercolmillo, triturar, cola férrea, ida y vuelta"
+          },
+          {
+            "nombre": "Electabuzz",
+            "nivel": "42",
+            "movs": "Puño trueno, puño hielo, puño fuego, psíquico"
+          },
+          {
+            "nombre": "Tauros",
+            "nivel": "43",
+            "movs": "Avalancha, golpe cuerpo, cabezazo zen, vendetta"
+          }
+        ]
+      },
+      {
+        "entrenador": "Tercer Estafador",
+        "equipo": [
+          {
+            "nombre": "Arbok",
+            "nivel": "41",
+            "movs": "Triturar, colm.veneno, colm.rayo, colm.fuego"
+          },
+          {
+            "nombre": "Raichu",
+            "nivel": "42",
+            "movs": "Rayo, golpe cuerpo, surf, sorpresa"
+          },
+          {
+            "nombre": "Rapidash",
+            "nivel": "43",
+            "movs": "Envite ígneo, fuerza equina, megacuerno, voltio cruel"
+          },
+          {
+            "nombre": "Jynx",
+            "nivel": "43",
+            "movs": "Psíquico, beso amoroso, viento hielo, beso drenaje"
+          },
+          {
+            "nombre": "Gyarados",
+            "nivel": "44",
+            "movs": "Enfado, cascada, terremoto, bote"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "archi7-1",
+    "region": "Archi7",
+    "nombre": "Cueva Tesoro",
+    "lugar": "Isla Prima",
+    "guia": "Derrota a Administrador Devon Esmeralda (Tropius nv. 66, Cradily nv. 67, Probopass nv. 67, Metagross nv. 68, Registeel nv. 69, Sceptile nv. 70).",
+    "pasos": [
+      {
+        "entrenador": "Administrador Devon Esmeralda",
+        "equipo": [
+          {
+            "nombre": "Tropius",
+            "nivel": "66",
+            "movs": "Lluevehojas, cometa draco, tierra viva, tajo aéreo"
+          },
+          {
+            "nombre": "Cradily",
+            "nivel": "67",
+            "movs": "Reserva, recuperación, poder pasado, gigadrenado"
+          },
+          {
+            "nombre": "Probopass",
+            "nivel": "67",
+            "movs": "Rayo meteoro, foco resplandor, rayo, tierra viva"
+          },
+          {
+            "nombre": "Metagross",
+            "nivel": "68",
+            "movs": "Cabezahierro, agilidad, machada, cabezazo zen"
+          },
+          {
+            "nombre": "Registeel",
+            "nivel": "69",
+            "movs": "Foco resplandor"
+          },
+          {
+            "nombre": "Sceptile",
+            "nivel": "70",
+            "movs": "Lluevehojas, pulso dragón, gigadrenado, onda certera"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "archi7-2",
+    "region": "Archi7",
+    "nombre": "Negocio Recreativos Combate Triple",
+    "lugar": "Isla Secunda",
+    "guia": "Derrota a Primer Ex-ejecutivo Rocket (Weezing nv. 60, Kingler nv. 61, Mismagius nv. 61, Nidoqueen nv. 62). Derrota a Segundo Ex-ejecutivo Rocket (Victreebel nv. 60, Donphan nv. 61, Honchkrow nv. 61, Scizor nv. 62). Derrota a Ex-administrador Rocket Frank (Kabutops nv. 61, Drapion nv. 62, Staraptor nv. 62, Nidoking nv. 63, Torterra nv. 64, Garchomp nv. 65).",
+    "pasos": [
+      {
+        "entrenador": "Primer Ex-ejecutivo Rocket",
+        "equipo": [
+          {
+            "nombre": "Weezing",
+            "nivel": "60",
+            "movs": "Bomba lodo, lanzallamas, divide dolor, explosión"
+          },
+          {
+            "nombre": "Kingler",
+            "nivel": "61",
+            "movs": "Martillazo, avalancha, desarme, guillotina"
+          },
+          {
+            "nombre": "Mismagius",
+            "nivel": "61",
+            "movs": "Bola sombra, brillo mágico, ll.embrujada, psíquico"
+          },
+          {
+            "nombre": "Nidoqueen",
+            "nivel": "62",
+            "movs": "Lanzallamas, bomba lodo, rayo, tierra viva"
+          }
+        ]
+      },
+      {
+        "entrenador": "Segundo Ex-ejecutivo Rocket",
+        "equipo": [
+          {
+            "nombre": "Victreebel",
+            "nivel": "60",
+            "movs": "Lluevehojas, bomba lodo, desarme, chupavidas"
+          },
+          {
+            "nombre": "Donphan",
+            "nivel": "61",
+            "movs": "Terremoto, avalancha, canto helado, lanza mugre"
+          },
+          {
+            "nombre": "Honchkrow",
+            "nivel": "61",
+            "movs": "Golpe bajo, pico taladro, ala de acero, fuerza bruta"
+          },
+          {
+            "nombre": "Scizor",
+            "nivel": "62",
+            "movs": "Puño Bala, demolición, tijera x, desarme"
+          }
+        ]
+      },
+      {
+        "entrenador": "Ex-administrador Rocket Frank",
+        "equipo": [
+          {
+            "nombre": "Kabutops",
+            "nivel": "61",
+            "movs": "Hidroariete, roca afilada, acua jet, trampa rocas"
+          },
+          {
+            "nombre": "Drapion",
+            "nivel": "62",
+            "movs": "Puya nociva, guillotina, chupavidas"
+          },
+          {
+            "nombre": "Staraptor",
+            "nivel": "62",
+            "movs": "Vuelo, ida y vuelta, despejar, respiro"
+          },
+          {
+            "nombre": "Nidoking",
+            "nivel": "63",
+            "movs": "Lanzallamas, bomba lodo, rayo hielo, tierra viva"
+          },
+          {
+            "nombre": "Torterra",
+            "nivel": "64",
+            "movs": "Mazazo, pulimento, roca afilada, terremoto"
+          },
+          {
+            "nombre": "Garchomp",
+            "nivel": "65",
+            "movs": "Guillotina"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "archi7-3",
+    "region": "Archi7",
+    "nombre": "Bosque Baya - Gimnasio Psíquico",
+    "lugar": "Isla Tera",
+    "guia": "Derrota a Líder Tera Morfeo (Bronzong nv. 68, Blacephalon nv. 71, Musharna nv. 69, Hatterene nv. 69, Farigiraf nv. 70, Hypno-& nv. 72).",
+    "pasos": [
+      {
+        "entrenador": "Líder Tera Morfeo",
+        "equipo": [
+          {
+            "nombre": "Bronzong",
+            "nivel": "68",
+            "movs": "Trampa rocas, cuerpopesado, reflejo, pantalla luz"
+          },
+          {
+            "nombre": "Blacephalon",
+            "nivel": "71",
+            "movs": "Cabeza sorpresa, bola sombra, psíquico, lanzallamas"
+          },
+          {
+            "nombre": "Musharna",
+            "nivel": "69",
+            "movs": "Premonición, espacio raro, brillo mágico, bostezo"
+          },
+          {
+            "nombre": "Hatterene",
+            "nivel": "69",
+            "movs": "Paz mental, beso drenaje, psicocarga, ll.embrujada"
+          },
+          {
+            "nombre": "Farigiraf",
+            "nivel": "70",
+            "movs": "Espacio raro, psíquico, hierba lazo, vozarrón"
+          },
+          {
+            "nombre": "Hypno-&",
+            "nivel": "72",
+            "movs": "Brecha negra, psicocarga, esfera aural, barrera"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "archi7-4",
+    "region": "Archi7",
+    "nombre": "Cajas Anciana - Gimnasio Normal",
+    "lugar": "Isla Sétima",
+    "guia": "Derrota a Líder Sétima Zoe (Ambipom nv. 67, Miltank nv. 68, Kangaskhan nv. 68, Snorlax nv. 69, Wyrdeer nv. 70, Ursaluna nv. 71).",
+    "pasos": [
+      {
+        "entrenador": "Líder Sétima Zoe",
+        "equipo": [
+          {
+            "nombre": "Ambipom",
+            "nivel": "67",
+            "movs": "Sorpresa, doble filo, patada baja, desarme"
+          },
+          {
+            "nombre": "Miltank",
+            "nivel": "68",
+            "movs": "Golpe cuerpo, batido, terremoto, puño fuego"
+          },
+          {
+            "nombre": "Kangaskhan",
+            "nivel": "68",
+            "movs": "Golpe cuerpo, cabezazo zen, golpe bajo, sorpresa"
+          },
+          {
+            "nombre": "Snorlax",
+            "nivel": "69",
+            "movs": "Golpe cuerpo, cabezazo zen, terremoto, giga impacto"
+          },
+          {
+            "nombre": "Wyrdeer",
+            "nivel": "70",
+            "movs": "Bola sombra, psíquico, esfera aural, vozarrón"
+          },
+          {
+            "nombre": "Ursaluna",
+            "nivel": "71",
+            "movs": "Terremoto, golpe cuerpo, roca afilada, a bocajarro"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "archi7-5",
+    "region": "Archi7",
+    "nombre": "Oeste Isla Origen",
+    "lugar": "Isla Sétima",
+    "guia": "Derrota a Excultista Maki (Golurk nv. 71, Alakazam nv. 70, Espeon nv. 70, Slowking nv. 70, Milotic nv. 72, Trxatu nv. 73).",
+    "pasos": [
+      {
+        "entrenador": "Excultista Maki",
+        "equipo": [
+          {
+            "nombre": "Golurk",
+            "nivel": "71",
+            "movs": "Poltergeist, puñodinámico, trampa rocas, puño hielo"
+          },
+          {
+            "nombre": "Alakazam",
+            "nivel": "70",
+            "movs": "Psíquico, bola sombra, brillo mágico, onda certera"
+          },
+          {
+            "nombre": "Espeon",
+            "nivel": "70",
+            "movs": "Psíquico, bola sombra, brillo mágico, electrocañón"
+          },
+          {
+            "nombre": "Slowking",
+            "nivel": "70",
+            "movs": "Escaldar, lanzallamas, psíquico, rayo hielo"
+          },
+          {
+            "nombre": "Milotic",
+            "nivel": "72",
+            "movs": "Hidrobomba, recuperación, fuerza lunar, escaldar"
+          },
+          {
+            "nombre": "Trxatu",
+            "nivel": "73",
+            "movs": "Psicoataque, aerochorro, onda ígnea, gigadrenado"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "johto-1",
+    "region": "Johto",
+    "nombre": "Estudio Ruinas Alfa",
+    "lugar": "Ciudad Iris",
+    "guia": "Derrota a Científico Laboratorio Iris (Bastiodon nv. 78, Aerodactyl nv. 79, Dracovish nv. 79, Tyrantrum nv. 81, Rampardos nv. 81, Archeops nv. 82).",
+    "pasos": [
+      {
+        "entrenador": "Científico Laboratorio Iris",
+        "equipo": [
+          {
+            "nombre": "Bastiodon",
+            "nivel": "78",
+            "movs": "Trampa rocas, cabezahierro, avalancha, tóxico"
+          },
+          {
+            "nombre": "Aerodactyl",
+            "nivel": "79",
+            "movs": "Vuelo, roca afilada, colm.fuego, terremoto"
+          },
+          {
+            "nombre": "Dracovish",
+            "nivel": "79",
+            "movs": "Branquibocado, triturar, psicocolmillos, furia dragón"
+          },
+          {
+            "nombre": "Tyrantrum",
+            "nivel": "81",
+            "movs": "Testarazo"
+          },
+          {
+            "nombre": "Rampardos",
+            "nivel": "81",
+            "movs": "Avalancha, cabezazo zen, cabezahierro, puño fuego"
+          },
+          {
+            "nombre": "Archeops",
+            "nivel": "82",
+            "movs": "Acróbata, roca afilada, terremoto, llamarada"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "johto-2",
+    "region": "Johto",
+    "nombre": "Criapokemon Tauros/miltank Ruta 34",
+    "lugar": "Criapokemon Tauros/miltank Ruta 34",
+    "guia": "Derrota a Primer Criapokémon (Miltank nv. 79, Miltank nv. 79, Miltank nv. 79, Miltank nv. 79, Tauros nv. 80). Derrota a Segundo Criapokemon (Tauros nv. 79, Tauros nv. 79, Tauros nv. 79, Tauros nv. 79, Miltank nv. 80).",
+    "pasos": [
+      {
+        "entrenador": "Primer Criapokémon",
+        "equipo": [
+          {
+            "nombre": "Miltank",
+            "nivel": "79",
+            "movs": "Trampa rocas, tóxico, mov.sísmico, batido"
+          },
+          {
+            "nombre": "Miltank",
+            "nivel": "79",
+            "movs": "Terremoto, golpe cuerpo, puño fuego, cabezahierro"
+          },
+          {
+            "nombre": "Miltank",
+            "nivel": "79",
+            "movs": "Batido, maldición, golpe cuerpo, cabezazo zen"
+          },
+          {
+            "nombre": "Miltank",
+            "nivel": "79",
+            "movs": "Terremoto, cabezazo zen, puño fuego, golpe cuerpo"
+          },
+          {
+            "nombre": "Tauros",
+            "nivel": "80",
+            "movs": "Golpe cuerpo, llamarada, cabezazo zen, cabezahierro"
+          }
+        ]
+      },
+      {
+        "entrenador": "Segundo Criapokemon",
+        "equipo": [
+          {
+            "nombre": "Tauros",
+            "nivel": "79",
+            "movs": "Golpe"
+          },
+          {
+            "nombre": "Tauros",
+            "nivel": "79",
+            "movs": "Terremoto, golpe cuerpo, cabezazo zen, persecución"
+          },
+          {
+            "nombre": "Tauros",
+            "nivel": "79",
+            "movs": "Descanso, maldición, golpe cuerpo, avalancha"
+          },
+          {
+            "nombre": "Tauros",
+            "nivel": "79",
+            "movs": "Cabezazo zen, cabezahierro, golpe cuerpo, avalancha"
+          },
+          {
+            "nombre": "Miltank",
+            "nivel": "80",
+            "movs": "Golpe cuerpo"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "johto-3",
+    "region": "Johto",
+    "nombre": "Subterráneos Trigal",
+    "lugar": "Secundaria Bar Olivo",
+    "guia": "Derrota a Caballero Dueño Poketráfico Trigal (Aggron nv. 82, Poliwrath nv. 83, Roserade nv. 84, Aerodactyl nv. 85, Hydreigon nv. 86, Garchomp nv. 87).",
+    "pasos": [
+      {
+        "entrenador": "Caballero Dueño Poketráfico Trigal",
+        "equipo": [
+          {
+            "nombre": "Aggron",
+            "nivel": "82",
+            "movs": "Cuerpopesado, testarazo"
+          },
+          {
+            "nombre": "Poliwrath",
+            "nivel": "83",
+            "movs": "Puño drenaje, hidroariete, desarme, puya nociva"
+          },
+          {
+            "nombre": "Roserade",
+            "nivel": "84",
+            "movs": "Lluevehojas, paranormal, bomba lodo, somnífero"
+          },
+          {
+            "nombre": "Aerodactyl",
+            "nivel": "85",
+            "movs": "Acróbata, avalancha, terremoto, colm.fuego"
+          },
+          {
+            "nombre": "Hydreigon",
+            "nivel": "86",
+            "movs": "Pulso umbrío, cometa draco, cola férrea, llamarada"
+          },
+          {
+            "nombre": "Garchomp",
+            "nivel": "87",
+            "movs": "Terremoto, roca afilada, cometa draco, colm.fuego"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "johto-4",
+    "region": "Johto",
+    "nombre": "Almacén Mar Este C.olivo",
+    "lugar": "Secundaria Estafadores Kanto",
+    "guia": "Derrota a Primer Estafador (Granbull nv. 80, Hitmonchan nv. 81, Ninetales nv. 82, Electivire nv. 83, Tauros nv. 83, Scrafty nv. 84). Derrota a Segundo Estafador (Ambipom nv. 81, Hitmonlee nv. 82, Scizor nv. 83, Meganium nv. 84, Magmortar nv. 84, Barbaracle nv. 85). Derrota a Tercer Estafador (Weavile nv. 85, Lickilicky nv. 85, Tangrowth nv. 85, Magnezone nv. 85, Gyarados nv. 85, Pyroar nv. 86).",
+    "pasos": [
+      {
+        "entrenador": "Primer Estafador",
+        "equipo": [
+          {
+            "nombre": "Granbull",
+            "nivel": "80",
+            "movs": "Carantoña, triturar, a bocajarro, terremoto"
+          },
+          {
+            "nombre": "Hitmonchan",
+            "nivel": "81",
+            "movs": "Puño drenaje, ultrapuño, puño fuego, puño hielo"
+          },
+          {
+            "nombre": "Ninetales",
+            "nivel": "82",
+            "movs": "Lanzallamas, rayo solar, bola sombra, paranormal"
+          },
+          {
+            "nombre": "Electivire",
+            "nivel": "83",
+            "movs": "Tajo cruzado, puño fuego, terremoto, puño trueno"
+          },
+          {
+            "nombre": "Tauros",
+            "nivel": "83",
+            "movs": "Golpe cuerpo, cabezahierro, cabezazo zen, avalancha"
+          },
+          {
+            "nombre": "Scrafty",
+            "nivel": "84",
+            "movs": "Puño drenaje, desarme, puya nociva, danza dragón"
+          }
+        ]
+      },
+      {
+        "entrenador": "Segundo Estafador",
+        "equipo": [
+          {
+            "nombre": "Ambipom",
+            "nivel": "81",
+            "movs": "Sorpresa, pedrada, golpe cuerpo, recurrente"
+          },
+          {
+            "nombre": "Hitmonlee",
+            "nivel": "82",
+            "movs": "Desarme, sorpresa, a bocajarro, puño bala"
+          },
+          {
+            "nombre": "Scizor",
+            "nivel": "83",
+            "movs": "Ida y vuelta"
+          },
+          {
+            "nombre": "Meganium",
+            "nivel": "84",
+            "movs": "Gigadrenado, poder pasado, fuerza lunar, tierra viva"
+          },
+          {
+            "nombre": "Magmortar",
+            "nivel": "84",
+            "movs": "Llamarada, onda certera, rayo, energibola"
+          },
+          {
+            "nombre": "Barbaracle",
+            "nivel": "85",
+            "movs": "Hidroariete, puya nociva, tajo cruzado, fuerza"
+          }
+        ]
+      },
+      {
+        "entrenador": "Tercer Estafador",
+        "equipo": [
+          {
+            "nombre": "Weavile",
+            "nivel": "85",
+            "movs": "Sorpresa, desarme, chuzos, demolición"
+          },
+          {
+            "nombre": "Lickilicky",
+            "nivel": "85",
+            "movs": "Terremoto, golpe cuerpo, desarme, cabezazo zen"
+          },
+          {
+            "nombre": "Tangrowth",
+            "nivel": "85",
+            "movs": "Gigadrenado, onda certera, poder pasado, bomba lodo"
+          },
+          {
+            "nombre": "Magnezone",
+            "nivel": "85",
+            "movs": "Gigadrenado, poder pasado, fuerza lunar, tierra viva"
+          },
+          {
+            "nombre": "Gyarados",
+            "nivel": "85",
+            "movs": "Cascada"
+          },
+          {
+            "nombre": "Pyroar",
+            "nivel": "86",
+            "movs": "Vozarrón, llamarada, arenas ardientes, relajo"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "johto-5",
+    "region": "Johto",
+    "nombre": "Corrientes al Oeste de Ciudad Cerezo",
+    "lugar": "Corrientes al Oeste de Ciudad Cerezo",
+    "guia": "Derrota a Discípulo Pegaso (Skarmory nv. 84, Swellow nv. 85, Staraptor nv. 85, Togekiss nv. 86, Dragonite nv. 86, Pidgeot nv. 87). Derrota a Sra.aroma Shakura (Furret nv. 85, Ledian nv. 86, Corsola nv. 86, Sunflora nv. 87, Bellossom nv. 86, Meganium nv. 88).",
+    "pasos": [
+      {
+        "entrenador": "Discípulo Pegaso",
+        "equipo": [
+          {
+            "nombre": "Skarmory",
+            "nivel": "84",
+            "movs": "Trampa rocas, púas, pájaro osado, cabezahierro"
+          },
+          {
+            "nombre": "Swellow",
+            "nivel": "85",
+            "movs": "Imagen, vuelo, ala de acero, at.rápido"
+          },
+          {
+            "nombre": "Staraptor",
+            "nivel": "85",
+            "movs": "Pájaro osado"
+          },
+          {
+            "nombre": "Togekiss",
+            "nivel": "86",
+            "movs": "Tajo aéreo, onda trueno, brillo mágico, lanzallamas"
+          },
+          {
+            "nombre": "Dragonite",
+            "nivel": "86",
+            "movs": "Danza dragón, respiro, vuelo, sustituto"
+          },
+          {
+            "nombre": "Pidgeot",
+            "nivel": "87",
+            "movs": "Vendaval, hiperrayo, onda ígnea, respiro"
+          }
+        ]
+      },
+      {
+        "entrenador": "Sra.aroma Shakura",
+        "equipo": [
+          {
+            "nombre": "Furret",
+            "nivel": "85",
+            "movs": "Cabezazo, velocidad extrema, golpe bajo, a bocajarro"
+          },
+          {
+            "nombre": "Ledian",
+            "nivel": "86",
+            "movs": "Acróbata, ultrapuño, puño drenaje, desarme"
+          },
+          {
+            "nombre": "Corsola",
+            "nivel": "86",
+            "movs": "Trampa rocas, poder pasado, escaldar, recuperación"
+          },
+          {
+            "nombre": "Sunflora",
+            "nivel": "87",
+            "movs": "Gigadrenado, danza llama, tierra viva, beso drenaje"
+          },
+          {
+            "nombre": "Bellossom",
+            "nivel": "86",
+            "movs": "Gigadrenado, bomba lodo, absorbefuerza, fuerza lunar"
+          },
+          {
+            "nombre": "Meganium",
+            "nivel": "88",
+            "movs": "Meteorobola, fuerza lunar, gigadrenado, síntesis"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "johto-6",
+    "region": "Johto",
+    "nombre": "Laboratorio Elm",
+    "lugar": "Pueblo Primavera",
+    "guia": "Derrota a Profesor Elm (Feraligatr nv. 86, Nidoqueen-Y nv. 87, Raikou nv. 87, Porygon3 nv. 87, Tyranitar nv. 88, Electrode-Y nv. 89).",
+    "pasos": [
+      {
+        "entrenador": "Profesor Elm",
+        "equipo": [
+          {
+            "nombre": "Feraligatr",
+            "nivel": "86",
+            "movs": "Triturar, puño hielo, cabezazo zen, cascada"
+          },
+          {
+            "nombre": "Nidoqueen-Y",
+            "nivel": "87",
+            "movs": "Tierra viva, lanzallamas, rayo, bomba lodo"
+          },
+          {
+            "nombre": "Raikou",
+            "nivel": "87",
+            "movs": "Rayo, escaldar, paranormal, esfera aural"
+          },
+          {
+            "nombre": "Porygon3",
+            "nivel": "87",
+            "movs": "Triataque, bola sombra, recuperación, reflejo"
+          },
+          {
+            "nombre": "Tyranitar",
+            "nivel": "88",
+            "movs": "Triturar, danza dragón, avalancha, terremoto"
+          },
+          {
+            "nombre": "Electrode-Y",
+            "nivel": "89",
+            "movs": "Rayo, tierra viva, foco resplandor, pantalla luz"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "johto-7",
+    "region": "Johto",
+    "nombre": "Ancianos Pueblo Caoba",
+    "lugar": "Secundaria Carbón Azalea",
+    "guia": "Derrota a Empresario Carbón Azalea (Ninetales nv. 88, Magmortar nv. 89, Sirfetch'd nv. 89, Rotom Horno nv. 90, Kommo-O nv. 91, Camerupt nv. 92).",
+    "pasos": [
+      {
+        "entrenador": "Empresario Carbón Azalea",
+        "equipo": [
+          {
+            "nombre": "Ninetales",
+            "nivel": "88",
+            "movs": "Lanzallamas, rayo solar, pulso umbrío, reflejo"
+          },
+          {
+            "nombre": "Magmortar",
+            "nivel": "89",
+            "movs": "Llamarada, esfera aural, pulso umbrío, rayo"
+          },
+          {
+            "nombre": "Sirfetch'd",
+            "nivel": "89",
+            "movs": "A bocajarro"
+          },
+          {
+            "nombre": "Rotom Horno",
+            "nivel": "90",
+            "movs": "Sofoco, voltiocambio, pantalla luz, reflejo"
+          },
+          {
+            "nombre": "Kommo-O",
+            "nivel": "91",
+            "movs": "Roca afilada, puya nociva, garra dragón, a bocajarro"
+          },
+          {
+            "nombre": "Camerupt",
+            "nivel": "92",
+            "movs": "Llamarada, tierra viva, poder pasado, amnesia"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "dlc-1",
+    "region": "DLC",
+    "nombre": "Secundaria Ex Campeon Veneno",
+    "lugar": "Secundaria Ex Campeon Veneno",
+    "guia": "Derrota a Ex Campeón Johto Veneno (Nihilego nv. 100, Fezandipiti nv. 101, Naganadel nv. 101, Zarude nv. 101, Glimmora nv. 102, Goodra-& nv. 103).",
+    "pasos": [
+      {
+        "entrenador": "Ex Campeón Johto Veneno",
+        "equipo": [
+          {
+            "nombre": "Nihilego",
+            "nivel": "100",
+            "movs": "Onda tóxica, trampa rocas, joya de luz, púas tóxicas"
+          },
+          {
+            "nombre": "Fezandipiti",
+            "nivel": "101",
+            "movs": "Lanza mugre, paliza, respiro, ida y vuelta"
+          },
+          {
+            "nombre": "Naganadel",
+            "nivel": "101",
+            "movs": "Onda tóxica, cometa draco, llamarada, rayo"
+          },
+          {
+            "nombre": "Zarude",
+            "nivel": "101",
+            "movs": "Latigazo, lariat oscuro, puño drenaje, corpulencia"
+          },
+          {
+            "nombre": "Glimmora",
+            "nivel": "102",
+            "movs": "Bomba lodo, joya de luz, danza pétalo, trampa rocas"
+          },
+          {
+            "nombre": "Goodra-&",
+            "nivel": "103",
+            "movs": "Onda tóxica, fragor escamas, lanzallamas, rayo"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "dlc-2",
+    "region": "DLC",
+    "nombre": "Secundaria Ex Campeona Fantasma",
+    "lugar": "Secundaria Ex Campeona Fantasma",
+    "guia": "Derrota a Ex Campeona Johto Frida (Dragapult nv. 103, Gastly nv. 105, Spectrier nv. 103, Absol nv. 104, Calyrex Espectral nv. 105, Ninetales-& nv. 106).",
+    "pasos": [
+      {
+        "entrenador": "Ex Campeona Johto Frida",
+        "equipo": [
+          {
+            "nombre": "Dragapult",
+            "nivel": "103",
+            "movs": "Dracoflechas, golpe umbrío, psicocolmillos, danza dragón"
+          },
+          {
+            "nombre": "Gastly",
+            "nivel": "105",
+            "movs": "Rayo umbrío, onda tóxica, umbreozona, onda ígnea"
+          },
+          {
+            "nombre": "Spectrier",
+            "nivel": "103",
+            "movs": "Bola sombra, fuego fatuo, hiperrayo, esfera aural"
+          },
+          {
+            "nombre": "Absol",
+            "nivel": "104",
+            "movs": "Golpe bajo, garra umbría, a bocajarro, carantoña"
+          },
+          {
+            "nombre": "Calyrex Espectral",
+            "nivel": "105",
+            "movs": "Orbes espectro, fogonazo, esfera aural, psicocarga"
+          },
+          {
+            "nombre": "Ninetales-&",
+            "nivel": "106",
+            "movs": "Fuego Azul, arenas ardientes, orbes espectro, psíquico"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "dlc-3",
+    "region": "DLC",
+    "nombre": "Secundaria Faro Bill Neo Celeste",
+    "lugar": "Secundaria Faro Bill Neo Celeste",
+    "guia": "Derrota a Científico Celio (Aerodactyl Esqueleto nv. 103, Arcanine Hisui nv. 102, Lapras nv. 102, Ditto nv. 103, Mew nv. 104, Clefable nv. 105).",
+    "pasos": [
+      {
+        "entrenador": "Científico Celio",
+        "equipo": [
+          {
+            "nombre": "Aerodactyl Esqueleto",
+            "nivel": "103",
+            "movs": "Trampa rocas, ala bis, hueso sombrío, terremoto"
+          },
+          {
+            "nombre": "Arcanine Hisui",
+            "nivel": "102",
+            "movs": "Roca veloz, sol matinal, arremetida, erupción de ira"
+          },
+          {
+            "nombre": "Lapras",
+            "nivel": "102",
+            "movs": "Rompecoraza, hidrobomba, rayo, frío polar"
+          },
+          {
+            "nombre": "Ditto",
+            "nivel": "103",
+            "movs": "Transformación"
+          },
+          {
+            "nombre": "Mew",
+            "nivel": "104",
+            "movs": "Masa cósmica, poder reserva, plancha corporal, respiro"
+          },
+          {
+            "nombre": "Clefable",
+            "nivel": "105",
+            "movs": "Fuerza lunar, danza aleteo, psíquico, lanzallamas"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "hoenn-1",
+    "region": "Hoenn",
+    "nombre": "Secundaria Fuji Neo Túnel Roca",
+    "lugar": "Secundaria Fuji Neo Túnel Roca",
+    "guia": "Derrota a Neo Líder Fucsia Shachiko (Ariados nv. 105, Gliscor nv. 106, Weezing nv. 106, Crobat nv. 107, Venomoth nv. 108, Kangaskhan nv. 109). Derrota a Guardia (Kangaskhan nv. 110, Kangaskhan nv. 110, Marowak nv. 109, Marowak nv. 109, Guardia nv. 111).",
+    "pasos": [
+      {
+        "entrenador": "Neo Líder Fucsia Shachiko",
+        "equipo": [
+          {
+            "nombre": "Ariados",
+            "nivel": "105",
+            "movs": "Telaraña, púas tóxicas, golpe bajo, megacuerno"
+          },
+          {
+            "nombre": "Gliscor",
+            "nivel": "106",
+            "movs": "Terremoto, protección, respiro, imagen"
+          },
+          {
+            "nombre": "Weezing",
+            "nivel": "106",
+            "movs": "Bomba lodo, fuego fatuo, lanzallamas, rayo"
+          },
+          {
+            "nombre": "Crobat",
+            "nivel": "107",
+            "movs": "Ala bis"
+          },
+          {
+            "nombre": "Venomoth",
+            "nivel": "108",
+            "movs": "Danza aleteo, zumbido, gigadrenado, bomba lodo"
+          },
+          {
+            "nombre": "Kangaskhan",
+            "nivel": "109",
+            "movs": "Golpe cuerpo, golpe bajo, puño incremento, terremoto"
+          }
+        ]
+      },
+      {
+        "entrenador": "Guardia",
+        "equipo": [
+          {
+            "nombre": "Kangaskhan",
+            "nivel": "110",
+            "movs": "Golpe cuerpo, terremoto, golpe bajo, puño drenaje"
+          },
+          {
+            "nombre": "Kangaskhan",
+            "nivel": "110",
+            "movs": "Golpe cuerpo, terremoto, golpe bajo, puño drenaje"
+          },
+          {
+            "nombre": "Marowak",
+            "nivel": "109",
+            "movs": "Huesomerang, roca afilada, poltergeist, imagen"
+          },
+          {
+            "nombre": "Marowak",
+            "nivel": "109",
+            "movs": "Huesomerang, roca afilada, poltergeist, imagen"
+          },
+          {
+            "nombre": "Guardia",
+            "nivel": "111",
+            "movs": "Golpe cuerpo, golpe bajo, huesomerang, puño drenaje"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "hoenn-2",
+    "region": "Hoenn",
+    "nombre": "Secundaria Chica Playa Ciudad Portual",
+    "lugar": "Secundaria Chica Playa Ciudad Portual",
+    "guia": "Derrota a Dueño Casa Playa (Crawdaunt nv. 109, Walrein nv. 110, Flygon nv. 110, Slaking nv. 111, Sharpedo nv. 112, Toucannon nv. 112). Derrota a Hija Dueño Casa Playa (Delcatty nv. 109, Exploud nv. 110, Chatot nv. 110, Banette nv. 111).",
+    "pasos": [
+      {
+        "entrenador": "Dueño Casa Playa",
+        "equipo": [
+          {
+            "nombre": "Crawdaunt",
+            "nivel": "109",
+            "movs": "Desarme, acua jet, martillazo, fuerza bruta"
+          },
+          {
+            "nombre": "Walrein",
+            "nivel": "110",
+            "movs": "Tóxico, protección, surf, rayo hielo"
+          },
+          {
+            "nombre": "Flygon",
+            "nivel": "110",
+            "movs": "Enfado"
+          },
+          {
+            "nombre": "Slaking",
+            "nivel": "111",
+            "movs": "Giga impacto"
+          },
+          {
+            "nombre": "Sharpedo",
+            "nivel": "112",
+            "movs": "Triturar, colm.hielo, psicocolmillos, hidroariete"
+          },
+          {
+            "nombre": "Toucannon",
+            "nivel": "112",
+            "movs": "Pico cañón, pedrada, recurrente, viento afín"
+          }
+        ]
+      },
+      {
+        "entrenador": "Hija Dueño Casa Playa",
+        "equipo": [
+          {
+            "nombre": "Delcatty",
+            "nivel": "109",
+            "movs": "Sorpresa, golpe bajo, doble filo, onda trueno"
+          },
+          {
+            "nombre": "Exploud",
+            "nivel": "110",
+            "movs": "Estruendo, llamarada, surf, onda certera"
+          },
+          {
+            "nombre": "Chatot",
+            "nivel": "110",
+            "movs": "Estruendo, onda ígnea, ida y vuelta, alarido"
+          },
+          {
+            "nombre": "Banette",
+            "nivel": "111",
+            "movs": "Lanza mugre, golpe bajo, poltergeist, fuego fatuo"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "hoenn-3",
+    "region": "Hoenn",
+    "nombre": "Secundaria Museos Hoenn",
+    "lugar": "Secundaria Museos Hoenn",
+    "guia": "Derrota a As del Frente Fortunia (Sandaconda nv. 113, Shuckle nv. 114, Gyarados nv. 115, Milotic nv. 115, Seviper nv. 116, Serperior nv. 116). Derrota a Ases del Frente Sabino y Tactio (combate Doble) (Articuno nv. 116, Charizard nv. 118, Salamence nv. 117, Metagross nv. 116, Lucario nv. 118, Latias nv. 117). Derrota a Dama Torre Destra (Archaludon nv. 116, Snorlax nv. 116, Alakazam nv. 116, Entei nv. 117, Raikou nv. 117, Latios nv. 119).",
+    "pasos": [
+      {
+        "entrenador": "As del Frente Fortunia",
+        "equipo": [
+          {
+            "nombre": "Sandaconda",
+            "nivel": "113",
+            "movs": "Trampa rocas, deslumbrar, terremoto, descanso"
+          },
+          {
+            "nombre": "Shuckle",
+            "nivel": "114",
+            "movs": "Tóxico, protección, descanso, rizo defensa"
+          },
+          {
+            "nombre": "Gyarados",
+            "nivel": "115",
+            "movs": "Enfado, terremoto, triturar, acua cola"
+          },
+          {
+            "nombre": "Milotic",
+            "nivel": "115",
+            "movs": "Hidrobomba, fuerza lunar"
+          },
+          {
+            "nombre": "Seviper",
+            "nivel": "116",
+            "movs": "Onda tóxica, gigadrenado, lanzallamas, golpe bajo"
+          },
+          {
+            "nombre": "Serperior",
+            "nivel": "116",
+            "movs": "Cometa draco, lluevehojas, gigadrenado, pulso dragón"
+          }
+        ]
+      },
+      {
+        "entrenador": "Ases del Frente Sabino y Tactio (combate Doble)",
+        "equipo": [
+          {
+            "nombre": "Articuno",
+            "nivel": "116",
+            "movs": "Ventisca, vendaval, respiro, pantalla luz"
+          },
+          {
+            "nombre": "Charizard",
+            "nivel": "118",
+            "movs": "Garra dragón, envite ígneo, terremoto, respiro"
+          },
+          {
+            "nombre": "Salamence",
+            "nivel": "117",
+            "movs": "Hidrobomba, llamarada, cometa draco, vendaval"
+          },
+          {
+            "nombre": "Metagross",
+            "nivel": "116",
+            "movs": "Puño meteoro, cabezazo zen, terremoto, puño bala"
+          },
+          {
+            "nombre": "Lucario",
+            "nivel": "118",
+            "movs": "A bocajarro, puño bala, puño meteoro, puño hielo"
+          },
+          {
+            "nombre": "Latias",
+            "nivel": "117",
+            "movs": "Surf, reflejo, bola neblina, recuperación"
+          }
+        ]
+      },
+      {
+        "entrenador": "Dama Torre Destra",
+        "equipo": [
+          {
+            "nombre": "Archaludon",
+            "nivel": "116",
+            "movs": "Cometa draco, plancha corporal, trampa rocas, onda trueno"
+          },
+          {
+            "nombre": "Snorlax",
+            "nivel": "116",
+            "movs": "Maldición, descanso, golpe cuerpo, triturar"
+          },
+          {
+            "nombre": "Alakazam",
+            "nivel": "116",
+            "movs": "Psíquico, onda certera, brillo mágico, reflejo"
+          },
+          {
+            "nombre": "Entei",
+            "nivel": "117",
+            "movs": "Fuego sagrado, vel.extrema, fuerza equina, triturar"
+          },
+          {
+            "nombre": "Raikou",
+            "nivel": "117",
+            "movs": "Rayo, paz mental, paranormal, esfera aural"
+          },
+          {
+            "nombre": "Latios",
+            "nivel": "119",
+            "movs": "Paz mental, resplandor, recuperación, pulso dragón"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  },
+  {
+    "id": "hoenn-4",
+    "region": "Hoenn",
+    "nombre": "Secundaria Cueva Cardumen-isla Suprema",
+    "lugar": "Secundaria Cueva Cardumen-isla Suprema",
+    "guia": "Derrota a As del Frente Aniceto (Amoonguss nv. 117, Lycanrock-Dusk nv. 118, Suicune nv. 119, Audino nv. 120, Kyogre nv. 120, Jirachi nv. 121).",
+    "pasos": [
+      {
+        "entrenador": "As del Frente Aniceto",
+        "equipo": [
+          {
+            "nombre": "Amoonguss",
+            "nivel": "117",
+            "movs": "Espora, gigadrenado, bomba lodo, poder oculto (fuego)"
+          },
+          {
+            "nombre": "Lycanrock-Dusk",
+            "nivel": "118",
+            "movs": "Roca veloz, a bocajarro, golpe bajo, roca afilada"
+          },
+          {
+            "nombre": "Suicune",
+            "nivel": "119",
+            "movs": "Hidrobomba, frío polar, bola sombra, paranormal"
+          },
+          {
+            "nombre": "Audino",
+            "nivel": "120",
+            "movs": "Psíquico, fuerza lunar, deseo, campana cura"
+          },
+          {
+            "nombre": "Kyogre",
+            "nivel": "120",
+            "movs": "Pulso primigenio, trueno, frío polar, salpicar"
+          },
+          {
+            "nombre": "Jirachi",
+            "nivel": "121",
+            "movs": "Psíquico, rayo meteoro, esfera aural, metaláser"
+          }
+        ]
+      }
+    ],
+    "recompensa": null
+  }
+]
